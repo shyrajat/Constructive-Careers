@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | CONSTRUCTIVE REACH</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --brand-gold: #D4AF37; 
+            --brand-dark: #0a0a0a;
+            --brand-blue: #002347;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #fcfcfc;
+            margin: 0;
+        }
+
+        /* Giant Header Section */
+        .mega-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Parallax effect */
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        .company-name {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(3rem, 10vw, 7rem); /* Responsive giant text */
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 12px;
+            line-height: 1;
+            margin-bottom: 20px;
+            text-shadow: 0px 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .tagline {
+            font-size: 1.5rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--brand-gold);
+            font-weight: 600;
+        }
+
+        .hero-divider {
+            width: 150px;
+            height: 6px;
+            background-color: var(--brand-gold);
+            margin: 30px auto;
+        }
+
+        /* Form Styling */
+        .application-section {
+            margin-top: -120px;
+            padding-bottom: 80px;
+        }
+
+        .card {
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+            border-top: 8px solid var(--brand-gold);
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: var(--brand-blue);
+        }
+
+        .btn-primary {
+            background-color: var(--brand-blue);
+            border: none;
+            padding: 15px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+            border-radius: 10px;
+            transition: 0.4s;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--brand-gold);
+            transform: scale(1.02);
+            color: black;
+        }
+
+        /* Contact Details */
+        .footer-info {
+            background: #111;
+            color: #ccc;
+            padding: 60px 0;
+        }
+
+        .footer-info h4 {
+            color: white;
+            margin-bottom: 20px;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .highlight-text {
+            color: var(--brand-gold);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-dark bg-black sticky-top py-3">
+        <div class="container justify-content-center">
+            <span class="navbar-brand mb-0 h1" style="letter-spacing: 2px;">CONSTRUCTIVE REACH</span>
+        </div>
+    </nav>
+
+    <header class="mega-header">
+        <div class="container">
+            <img src="logo.png" alt="" style="max-height: 120px; margin-bottom: 30px;" onerror="this.style.display='none'">
+            <h1 class="company-name">CONSTRUCTIVE<br>REACH</h1>
+            <div class="hero-divider"></div>
+            <p class="tagline">Excellence in Construction & Infrastructure</p>
+        </div>
+    </header>
+
+    <section class="container application-section">
+        <div class="row justify-content-center">
+            <div class="col-xl-8 col-lg-10">
+                <div class="card p-4 p-md-5">
+                    <div class="text-center mb-5">
+                        <h2 class="fw-bold">Join Our Workforce</h2>
+                        <p class="text-muted">Fill out the details below to submit your resume directly to our HR department.</p>
+                    </div>
+
+                    <form action="https://formspree.io/f/rajat.s@constructivereach.com" method="POST" enctype="multipart/form-data">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" name="name" class="form-control form-control-lg" placeholder="Enter full name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Contact Number</label>
+                                <input type="tel" name="phone" class="form-control form-control-lg" placeholder="Phone number" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" name="email" class="form-control form-control-lg" placeholder="email@address.com" required>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Position of Interest</label>
+                                <select name="position" class="form-select form-select-lg">
+                                    <option selected disabled>Choose a role...</option>
+                                    <option>Civil Engineer</option>
+                                    <option>Site Supervisor</option>
+                                    <option>Project Manager</option>
+                                    <option>Accountant</option>
+                                    <option>Other / General Application</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Upload Resume <span class="text-muted">(PDF or DOCX)</span></label>
+                                <input type="file" name="upload" class="form-control form-control-lg" accept=".pdf,.doc,.docx" required>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Brief Introduction</label>
+                                <textarea name="message" class="form-control" rows="4" placeholder="Tell us why you are a good fit for Constructive Reach..."></textarea>
+                            </div>
+
+                            <div class="col-12 pt-3">
+                                <button type="submit" class="btn btn-primary w-100 shadow">SUBMIT YOUR APPLICATION</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-info">
+        <div class="container">
+            <div class="row text-center text-md-start">
+                <div class="col-md-4 mb-5">
+                    <h4>CONSTRUCTIVE REACH</h4>
+                    <p>Leading the way in modern infrastructure and construction solutions across the region.</p>
+                </div>
+                <div class="col-md-4 mb-5">
+                    <h4>VISIT US</h4>
+                    <p>[Your Building Name/No.]<br>
+                    [Your Street Name]<br>
+                    [City, State, Zip Code]</p>
+                </div>
+                <div class="col-md-4 mb-5">
+                    <h4>DIRECT CONTACT</h4>
+                    <p>
+                        Email: <span class="highlight-text">rajat.s@constructivereach.com</span><br>
+                        Phone: <span class="highlight-text">+123 456 7890</span>
+                    </p>
+                </div>
+            </div>
+            <hr style="border-color: #333;">
+            <div class="text-center pt-3">
+                <p class="small">&copy; 2026 Constructive Reach. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+  </html>
+  
